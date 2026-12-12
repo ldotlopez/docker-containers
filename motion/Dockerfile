@@ -1,4 +1,4 @@
-FROM ubuntu:20.10
+FROM ubuntu:26.04
 LABEL org.opencontainers.image.authors="luis@cuarentaydos.com"
 
 VOLUME /data
