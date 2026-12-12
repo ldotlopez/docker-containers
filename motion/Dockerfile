@@ -1,4 +1,4 @@
-FROM ubuntu:20.10
+FROM ubuntu:groovy-20210723
 LABEL org.opencontainers.image.authors="luis@cuarentaydos.com"
 
 VOLUME /data
